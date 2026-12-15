@@ -16,9 +16,6 @@ Results come from the documented simulator, not casino observations.
 - `report/main.tex`: editable report source using the supplied `project.sty`.
 - `results/`: numerical results, settings, split membership and model files.
 
-Extract the whole ZIP before rerunning the notebook; its relative imports and
-result files are located beside it. The separately delivered notebook includes
-rendered outputs for immediate inspection.
 
 ## Principal findings
 
@@ -156,14 +153,4 @@ Profit was evaluated with 3,000 fresh sessions per policy per split and bankroll
 There is no GPU execution, computer vision, real-player validation, composition-
 perfect Kelly policy, or unrestricted equilibrium claim.
 
-## Before submission
 
-The report is an AI-assisted research draft. Review the simulator, run the
-notebook, verify that the interpretations match the tables, and retain an
-accurate AI acknowledgement. Confirm instructor approval for the project route
-and any submission-portal requirements; the supplied rubric does not specify
-an upload naming convention or a mandatory code-hosting URL.
-
-Due: **December 15, 2026**. Report weight: **30%**. Maximum: **eight pages,
-excluding references**. Assessment: clarity, significance, rigor, presentation
-and completeness.
