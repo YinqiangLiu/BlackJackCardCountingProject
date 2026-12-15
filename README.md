@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36403552/README.md)
 # Detecting Card Counting in Blackjack
 
 CS680 final research project for Yinqiang Liu, based on the supplied proposal
