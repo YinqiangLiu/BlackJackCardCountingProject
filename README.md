@@ -1,5 +1,5 @@
 [README.md](https://github.com/user-attachments/files/36403552/README.md)
-# BlackJackCardCountingProject# Detecting Card Counting in Blackjack
+# Detecting Card Counting in Blackjack
 
 CS680 final research project for Yinqiang Liu, based on the supplied proposal
 and the December 15, 2026 final-report requirements.
@@ -14,7 +14,6 @@ Results come from the documented simulator, not casino observations.
   Main Results, Conclusion and AI acknowledgement.
 - `CS680_Blackjack_Project.ipynb`: executed notebook that explains the protocol,
   inspects the data, and reproduces tables from the measured results.
-- `RUBRIC_CHECKLIST.md`: requirements and where they are addressed.
 - `report/main.tex`: editable report source using the supplied `project.sty`.
 - `results/`: numerical results, settings, split membership and model files.
 
